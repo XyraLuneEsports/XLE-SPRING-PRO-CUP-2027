@@ -128,7 +128,7 @@ XyraLuneEsports is committed to delivering high-quality, fair, exciting and mutu
 | Tournament | XLE Spring Pro Cup 2027 |
 | Title | Counter-Strike 2 (CS2) |
 | Organizer | XyraLuneEsports |
-| Tier | Tier 2. HLTV coverage and VRS consideration are sought from the top eight onward, subject to actual HLTV and Valve records. |
+| Tier | Tier 2. The organizer will seek VRS consideration from the top eight onward. Valve determines which matches count toward the rankings. |
 | Region | Asia, as determined by Valve’s regional eligibility rules |
 | Format | All stages online; no centralized offline venue |
 | Roster composition | 5 starting players + 1 substitute per team (only ONE substitute may be registered per team) |
@@ -303,7 +303,7 @@ Each team consists of 5 starting players and 1 substitute; **only ONE substitute
 
 [Team registration form](https://docs.google.com/forms/d/e/1FAIpQLSeGFACk6r9ODFC3m_PznvHpd46Lo_Jo8UDyNprbRsSNZ4eFfA/viewform) · [Public register](https://docs.google.com/spreadsheets/d/1-h8c4s-q1hsk8vDBSrMi9Ur-BNLvLEcThUKRaTu75v8/edit)
 
-One representative registers each team. The contact nickname, team role, Discord username, WeChat ID and requests for 5EPlay registration assistance are for event staff only. A Discord username is required. WeChat ID and the team’s HLTV profile are optional.
+One representative registers each team. The contact nickname, team role, Discord username, WeChat ID and requests for 5EPlay registration assistance are for event staff only. A Discord username is required. WeChat ID is optional.
 
 ### 1.12.2  Roster Lock
 

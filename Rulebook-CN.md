@@ -128,7 +128,7 @@ XyraLuneEsports 致力于为选手、观众与合作伙伴呈现高质量、公�
 | 赛事全称 | XLE Spring Pro Cup 2027 |
 | 比赛项目 | Counter-Strike 2（CS2） |
 | 赛事主办 | XyraLuneEsports |
-| 赛事等级 | Tier 2，正赛八强阶段申请 HLTV 收录与 VRS 计分，实际收录及计分以 HLTV 和 Valve 的记录为准 |
+| 赛事等级 | Tier 2，拟从八强正赛开始申请 VRS 计分，实际计分以 Valve 的记录为准 |
 | 参赛赛区 | 亚洲，按 Valve 的亚洲赛区归属规则认定 |
 | 比赛形式 | 全程线上进行，不设线下集中场地 |
 | 阵容编制 | 每队 5 名首发选手 + 1 名替补（本赛事仅允许报名 1 名替补） |
@@ -303,7 +303,7 @@ XyraLuneEsports 拥有本赛事全部比赛的转播权。参赛队伍不得拒�
 
 [战队报名表](https://docs.google.com/forms/d/e/1FAIpQLSeGFACk6r9ODFC3m_PznvHpd46Lo_Jo8UDyNprbRsSNZ4eFfA/viewform) · [报名公示](https://docs.google.com/spreadsheets/d/1-h8c4s-q1hsk8vDBSrMi9Ur-BNLvLEcThUKRaTu75v8/edit)
 
-每队由一名代表报名。联系人昵称、队内身份、Discord 用户名、微信号及 5EPlay 注册协助需求仅供赛事管理方使用。Discord 用户名必填，微信号及战队 HLTV 主页选填。
+每队由一名代表报名。联系人昵称、队内身份、Discord 用户名、微信号及 5EPlay 注册协助需求仅供赛事管理方使用。Discord 用户名必填，微信号选填。
 
 ### 1.12.2  阵容锁定
 
