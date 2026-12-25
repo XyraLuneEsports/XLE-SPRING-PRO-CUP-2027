@@ -2,7 +2,7 @@
 
 ## 汐灵电竞春季职业杯 · Counter-Strike 2 线上赛规则书
 
-> 中文审阅稿 v0.2
+> 中文版 V1.0
 >
 > 主办及运营：汐灵电竞（XyraLuneEsports）
 > 赛事等级：Tier 2（全公开海选，拟申请 VRS 计分）

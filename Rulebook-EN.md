@@ -2,7 +2,7 @@
 
 ## Counter-Strike 2 Online Competition Rulebook
 
-> English review draft v0.2
+> English Version V1.0
 >
 > Organizer and operator: XyraLuneEsports (汐灵电竞)
 > Tier 2 · Open qualification only · VRS consideration sought
