@@ -309,7 +309,7 @@ The following eligibility standards apply uniformly and transparently to all par
 
 ### 1.12.1  Registration and Slots
 
-Each team consists of 5 starting players and 1 substitute; **only ONE substitute may be registered per team in this Tournament**. All players must hold a 5EPlay account in good standing and normal working order. Open registration is submitted through the official form; registration order is determined by the form submission timestamp and is displayed in real time in a public read-only table that anyone may inspect. After registering, teams must submit verification materials to the official email [official registration / verification email, per the pre-event announcement] within 48 hours; slots are not retained for teams that fail to submit on time. Open registration is capped at 64 teams; teams beyond the cap enter a waiting list in submission order.
+Each team consists of 5 starting players and 1 substitute; **only ONE substitute may be registered per team in this Tournament**. All players must hold a 5EPlay account in good standing and normal working order. Open registration is submitted through the official form; registration order is determined by the form submission timestamp and is displayed in real time in a public read-only table that anyone may inspect. After registering, teams must submit verification materials to the official email <nagehehenb@gmail.com> within 48 hours; slots are not retained for teams that fail to submit on time. Open registration is capped at 64 teams; teams beyond the cap enter a waiting list in submission order.
 
 [Team registration form](https://docs.google.com/forms/d/e/1FAIpQLSeGFACk6r9ODFC3m_PznvHpd46Lo_Jo8UDyNprbRsSNZ4eFfA/viewform) · [Public register](https://docs.google.com/spreadsheets/d/1-h8c4s-q1hsk8vDBSrMi9Ur-BNLvLEcThUKRaTu75v8/edit)
 
@@ -980,4 +980,4 @@ The table below is the first-instance baseline; Officials may aggravate or mitig
 - **Materials:** state the match, map, round timestamps and grounds of dispute, with verifiable evidence such as demo, screenshots and recordings.
 - **Effect:** the on-site ruling and match result remain in effect during appeal; where a genuine error exists, Officials correct and announce it separately.
 - **Finality:** the Tournament Administration's ruling on a dispute is final.
-- **Official registration/verification email:** [to be added]; **official operations group/voice channel:** [to be added]; **proctoring meeting:** [to be added].
+- **Official registration/verification email:** <nagehehenb@gmail.com>; **official operations group/voice channel:** [to be added]; **proctoring meeting:** [to be added].
