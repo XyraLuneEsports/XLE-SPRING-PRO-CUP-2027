@@ -145,7 +145,7 @@ XyraLuneEsports is committed to delivering high-quality, fair, exciting and mutu
 | Milestone | Time (Beijing Time) |
 | --- | --- |
 | Announcement and additional information | Dates to be announced, no later than two weeks before qualification begins |
-| Registration | Opens January 1, 2027, at least one week after the announcement. Closing time to be announced. |
+| Registration | Opens January 1, 2027, at least one week after the announcement. Registration closes on January 14, 2027. |
 | Roster lock and publication date of the seeding VRS | As specified in the additional information |
 | Qualifier, top eight and grand final | January 16–21, 2027. See the official schedule for individual stages. |
 
@@ -344,7 +344,7 @@ The team must explain its lateness or absence to Officials; where the grounds ar
 
 ## 1.14  Slots and Roll-down
 
-All main-event places are earned through open qualification. If a qualified team withdraws or is disqualified, Officials determine the replacement by qualifier results or waiting-list order. The Tournament Administration has final authority over replacements.
+All main-event places are earned through open qualification. From January 14, 2027 (Beijing time), registered teams may not withdraw. This rule applies immediately upon submission to teams registering on January 14. Teams that refuse to play or fail to appear forfeit the affected matches. If a team withdraws before January 14 or is disqualified, Officials determine the replacement by qualifier results or waiting-list order. The Tournament Administration has final authority over replacements.
 
 <a id="xle-22"></a>
 
@@ -924,6 +924,7 @@ Officials may postpone or refuse a team's entry to a match until online integrit
 | Date / Period | Milestone |
 | --- | --- |
 | 2027-01-01 | Registration opens. Submit verification documents within 48 hours of registration. |
+| 2027-01-14 | Registration closes. No withdrawals from this date. Failure to play results in a forfeit. |
 | 2027-01-16 to 2027-01-21 | All stages. Broadcast delay of 240 seconds |
 
 | Within 30 working days after | Prize paid to team corporate account by placement (taxes borne by team) |
