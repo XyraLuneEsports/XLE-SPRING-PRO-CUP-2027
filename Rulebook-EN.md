@@ -300,7 +300,7 @@ The following eligibility standards apply uniformly and transparently to all par
 
 ### 1.12.1  Registration and Slots
 
-Each team consists of 5 starting players and 1 substitute; **only ONE substitute may be registered per team in this Tournament**. All players must hold a 5EPlay account in good standing and normal working order. Open registration is submitted through the official form; registration order is determined by the form submission timestamp and is displayed in real time in a public read-only table that anyone may inspect. After registering, teams must submit verification materials to the official email <nagehehenb@gmail.com> within 48 hours; slots are not retained for teams that fail to submit on time. Open registration is capped at 64 teams; teams beyond the cap enter a waiting list in submission order.
+Each team consists of 5 starting players and 1 substitute; **only ONE substitute may be registered per team in this Tournament**. All players must hold a 5EPlay account in good standing and normal working order. Open registration is submitted through the official form; registration order is determined by the form submission timestamp and is displayed in real time in a public read-only table that anyone may inspect. Open registration is capped at 64 teams; teams beyond the cap enter a waiting list in submission order.
 
 Team registration form
 
@@ -858,7 +858,7 @@ Officials may postpone or refuse a team's entry to a match until online integrit
 
 | Date / Period | Milestone |
 | --- | --- |
-| 2027-01-04 | Registration opens. Submit verification documents within 48 hours of registration. |
+| 2027-01-04 | Registration opens. |
 | 2027-01-12 | Registration closes. All teams pay the entry fee. |
 | 2027-01-13 | Roster lock. No voluntary withdrawals from 00:00 Beijing time. No-shows forfeit the affected matches. |
 | 2027-01-14 | Open qualifier (BO1 single elimination) to determine the top eight. All matches have a 240-second broadcast delay. |

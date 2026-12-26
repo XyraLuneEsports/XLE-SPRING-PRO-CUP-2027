@@ -39,9 +39,9 @@ All dates are in 2027, Beijing time (UTC+8). See the rulebook and official sched
 
 ## 报名与赛制 / Registration and format
 
-最多 64 队，按表单提交时间排序，超额队伍依次候补。报名顺序及时间戳见[公示表](https://docs.google.com/spreadsheets/d/1-h8c4s-q1hsk8vDBSrMi9Ur-BNLvLEcThUKRaTu75v8/edit)。报名后 48 小时内须向 <nagehehenb@gmail.com> 提交核验材料，逾期不保留名额。每队 5 名首发、1 名替补，选手须持有正常可用的 5EPlay 账号。
+最多 64 队，按表单提交时间排序，超额队伍依次候补。报名顺序及时间戳见[公示表](https://docs.google.com/spreadsheets/d/1-h8c4s-q1hsk8vDBSrMi9Ur-BNLvLEcThUKRaTu75v8/edit)。每队 5 名首发、1 名替补，选手须持有正常可用的 5EPlay 账号。
 
-Up to 64 teams are admitted in [public timestamp order](https://docs.google.com/spreadsheets/d/1-h8c4s-q1hsk8vDBSrMi9Ur-BNLvLEcThUKRaTu75v8/edit). Additional teams join the waiting list in submission order. Send verification materials to <nagehehenb@gmail.com> within 48 hours of registration or the slot will be released. Each team registers five starters and one substitute. All players need a 5EPlay account in good standing.
+Up to 64 teams are admitted in [public timestamp order](https://docs.google.com/spreadsheets/d/1-h8c4s-q1hsk8vDBSrMi9Ur-BNLvLEcThUKRaTu75v8/edit). Additional teams join the waiting list in submission order. Each team registers five starters and one substitute. All players need a 5EPlay account in good standing.
 
 满额时海选按 64 → 32 → 16 → 8 进行。八强全部从胜者组开始双败淘汰，除 BO5 总决赛外均为 BO3，共 14 个系列赛。
 
