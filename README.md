@@ -19,3 +19,5 @@
 > - XyraLuneEsports will announce the cancellation and publish refund progress through its official channels.
 
 ## [战队报名与公示 / Team Registration and Registered Teams](Registration.md)
+
+## [Valve 赛事注册说明 / Valve Tournament Registration](Valve-License.md)
