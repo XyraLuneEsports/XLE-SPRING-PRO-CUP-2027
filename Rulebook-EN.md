@@ -1,5 +1,14 @@
 # XLE Spring Pro Cup 2027
 
+> [!WARNING]
+> **Important — Main event cancellation and full entry fee refunds**
+>
+> If XyraLuneEsports has not received confirmation from HLTV that it will cover the eight-team main event by **18:00 Beijing time (UTC+8) on January 21, 2027**, the organizer will cancel all remaining matches, including the main event and grand final.
+>
+> - **Every team that paid the entry fee will receive a 100% refund, including teams eliminated in the open qualifier.** The organizer will refund the full fee to the original payment method within seven business days after the cancellation announcement.
+> - **Payment of the CNY 70,000 prize pool is conditional on the main event taking place.** No prize money will be paid if the main event is cancelled under this provision. The prize distribution and payment terms below apply only if the main event takes place.
+> - XyraLuneEsports will announce the cancellation and publish refund progress through its official channels.
+
 ## Counter-Strike 2 Online Competition Rulebook
 
 > English Version V1.0
@@ -181,7 +190,7 @@ XyraLuneEsports is committed to delivering high-quality, fair, exciting and mutu
 | 5th–8th | 4 | ¥4,000 |
 | Total | 8 | ¥70,000 |
 
-Prizes are remitted in a single payment to the winning team's designated corporate bank account within 30 working days after the Tournament ends; any taxes arising from the prize are borne by the winning team. Apart from the prizes listed above, the Tournament provides no other compensation of any kind, such as appearance fees, travel allowances or revenue share. Prizes strictly decrease between prize tiers, with equal payments within each tier.
+If the main event takes place, prizes are remitted in a single payment to the winning team's designated corporate bank account within 30 working days after the Tournament ends; any taxes arising from the prize are borne by the winning team. Apart from the prizes listed above, the Tournament provides no other compensation of any kind, such as appearance fees, travel allowances or revenue share. Prizes strictly decrease between prize tiers, with equal payments within each tier.
 
 <a id="xle-7"></a>
 
@@ -278,7 +287,7 @@ Apart from a lawful title sponsor, a team logo may not contain brands, teams or 
 
 ## 1.9  Prize Money
 
-Prizes are paid to the team's corporate account within 30 working days after the Tournament, per the standards in the Tournament Overview. Where a winning team fails to provide payment information, invoices or other required materials accurately and on time, payment is postponed accordingly until the issue is resolved. Taxes on prizes are borne by the winning team; apart from the prize pool, no other compensation is provided.
+If the main event takes place, prizes are paid to the team's corporate account within 30 working days after the Tournament, per the standards in the Tournament Overview. Where a winning team fails to provide payment information, invoices or other required materials accurately and on time, payment is postponed accordingly until the issue is resolved. Taxes on prizes are borne by the winning team; apart from the prize pool, no other compensation is provided.
 
 <a id="xle-17"></a>
 
