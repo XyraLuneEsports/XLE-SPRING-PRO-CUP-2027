@@ -9,6 +9,8 @@
 > - **Payment of the CNY 70,000 prize pool is conditional on the main event taking place.** No prize money will be paid if the main event is cancelled under this provision. The prize distribution and payment terms below apply only if the main event takes place.
 > - XyraLuneEsports will announce the cancellation and publish refund progress through its official channels.
 
+**[Entry fee refunds and inquiries](Refund-Policy.md)**
+
 ## Counter-Strike 2 Online Competition Rulebook
 
 > English Version V1.0
