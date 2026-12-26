@@ -145,9 +145,9 @@ XyraLuneEsports is committed to delivering high-quality, fair, exciting and mutu
 | Milestone | Time (Beijing Time) |
 | --- | --- |
 | Announcement and additional information | Dates to be announced, no later than two weeks before qualification begins |
-| Registration | Opens January 1, 2027, at least one week after the announcement. Registration closes on January 14, 2027. |
-| Roster lock and publication date of the seeding VRS | As specified in the additional information |
-| Qualifier, top eight and grand final | January 16–21, 2027. See the official schedule for individual stages. |
+| Registration | Opens January 3, 2027, at least one week after the announcement. Registration closes and all teams pay on January 11. |
+| Roster lock and seeding | Rosters lock on January 12. The additional information will specify the VRS publication date for seeding. |
+| Competition dates (Beijing time, UTC+8) | Open qualifier on January 13, 2027. Top eight on January 22–25, with the grand final on January 25. |
 
 <a id="xle-5"></a>
 
@@ -344,7 +344,7 @@ The team must explain its lateness or absence to Officials; where the grounds ar
 
 ## 1.14  Slots and Roll-down
 
-All main-event places are earned through open qualification. From January 14, 2027 (Beijing time), registered teams may not withdraw. This rule applies immediately upon submission to teams registering on January 14. Teams that refuse to play or fail to appear forfeit the affected matches. If a team withdraws before January 14 or is disqualified, Officials determine the replacement by qualifier results or waiting-list order. The Tournament Administration has final authority over replacements.
+All main-event places are earned through open qualification. All teams must pay the entry fee on January 11, 2027 (Beijing time). Registered teams may not voluntarily withdraw from 00:00 on January 12 (Beijing time). Teams that refuse to play or fail to appear forfeit the affected matches. If a team withdraws before January 12 or is disqualified, Officials determine the replacement by qualifier results or waiting-list order. The Tournament Administration has final authority over replacements.
 
 <a id="xle-22"></a>
 
@@ -923,9 +923,15 @@ Officials may postpone or refuse a team's entry to a match until online integrit
 
 | Date / Period | Milestone |
 | --- | --- |
-| 2027-01-01 | Registration opens. Submit verification documents within 48 hours of registration. |
-| 2027-01-14 | Registration closes. No withdrawals from this date. Failure to play results in a forfeit. |
-| 2027-01-16 to 2027-01-21 | All stages. Broadcast delay of 240 seconds |
+| 2027-01-03 | Registration opens. Submit verification documents within 48 hours of registration. |
+| 2027-01-11 | Registration closes. All teams pay the entry fee. |
+| 2027-01-12 | Roster lock. No voluntary withdrawals from 00:00 Beijing time. No-shows forfeit the affected matches. |
+| 2027-01-13 | Open qualifier (BO1 single elimination) to determine the top eight. All matches have a 240-second broadcast delay. |
+| 2027-01-14–21 | No matches scheduled. |
+| 2027-01-22 | Upper bracket round 1 (4 BO3s) |
+| 2027-01-23 | Lower bracket round 1 and upper bracket semifinals (4 BO3s total) |
+| 2027-01-24 | Lower bracket rounds 2 and 3 and upper bracket final (4 BO3s total) |
+| 2027-01-25 | Lower bracket final (BO3) and grand final (BO5) |
 
 | Within 30 working days after | Prize paid to team corporate account by placement (taxes borne by team) |
 
