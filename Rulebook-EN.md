@@ -306,6 +306,8 @@ Team registration form
 
 https://docs.google.com/forms/d/e/1FAIpQLSeGFACk6r9ODFC3m_PznvHpd46Lo_Jo8UDyNprbRsSNZ4eFfA/viewform
 
+Within 48 hours after your team submits the registration form, XyraLuneEsports staff will contact your team representative via Discord or WeChat.
+
 [Public register](https://docs.google.com/spreadsheets/d/1-h8c4s-q1hsk8vDBSrMi9Ur-BNLvLEcThUKRaTu75v8/edit)
 
 One representative registers each team. The contact nickname, team role, Discord username, WeChat ID and requests for 5EPlay registration assistance are for event staff only. A Discord username is required. WeChat ID is optional.

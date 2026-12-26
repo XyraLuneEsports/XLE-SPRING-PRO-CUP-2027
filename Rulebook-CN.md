@@ -306,6 +306,8 @@ XyraLuneEsports 拥有本赛事全部比赛的转播权。参赛队伍不得拒�
 
 https://docs.google.com/forms/d/e/1FAIpQLSeGFACk6r9ODFC3m_PznvHpd46Lo_Jo8UDyNprbRsSNZ4eFfA/viewform
 
+提交报名表后，XyraLuneEsports 赛事工作人员将在 48 小时内通过 Discord（DC）或微信主动联系您的战队代表。
+
 [报名公示](https://docs.google.com/spreadsheets/d/1-h8c4s-q1hsk8vDBSrMi9Ur-BNLvLEcThUKRaTu75v8/edit)
 
 每队由一名代表报名。联系人昵称、队内身份、Discord 用户名、微信号及 5EPlay 注册协助需求仅供赛事管理方使用。Discord 用户名必填，微信号选填。

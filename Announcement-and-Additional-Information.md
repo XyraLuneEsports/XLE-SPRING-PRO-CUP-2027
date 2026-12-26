@@ -8,6 +8,10 @@
 
 https://docs.google.com/forms/d/e/1FAIpQLSeGFACk6r9ODFC3m_PznvHpd46Lo_Jo8UDyNprbRsSNZ4eFfA/viewform
 
+提交报名表后，XyraLuneEsports 赛事工作人员将在 48 小时内通过 Discord（DC）或微信主动联系您的战队代表。
+
+Within 48 hours after your team submits the registration form, XyraLuneEsports staff will contact your team representative via Discord or WeChat.
+
 [报名公示 / Registered teams](https://docs.google.com/spreadsheets/d/1-h8c4s-q1hsk8vDBSrMi9Ur-BNLvLEcThUKRaTu75v8/edit) · [中文规则书](Rulebook-CN.md) · [English rulebook](Rulebook-EN.md)
 
 ## 参赛方式 / Entry
