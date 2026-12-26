@@ -15,7 +15,6 @@ Within 48 hours after your team submits the registration form, XyraLuneEsports s
 
 [报名公示与日程 / Registered Teams and Schedule](Registration.md)
 
-## [Valve 赛事注册说明 / Valve Tournament Registration](Valve-License.md)
 
 ## [赛事公告与补充信息 / Announcement and Additional Information](Announcement-and-Additional-Information.md)
 

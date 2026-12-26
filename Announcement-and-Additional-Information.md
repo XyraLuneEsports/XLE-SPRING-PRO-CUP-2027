@@ -87,6 +87,6 @@ There are no direct invitations, so direct-invitation disqualification criteria 
 
 Under rulebook section 1.9, prizes are paid to each winning team’s designated corporate account within 30 business days after the tournament ends. Teams bear applicable taxes. There are no appearance fees, travel subsidies, revenue shares or other participation payments.
 
-[Valve 赛事注册说明 / Registration statement](Valve-License.md) · [Valve 赛事运营要求 / Tournament Operation Requirements](https://github.com/ValveSoftware/counter-strike_rules_and_regs/blob/main/tournament-operation-requirements.md) · <nagehehenb@gmail.com>
+[Valve 赛事运营要求 / Tournament Operation Requirements](https://github.com/ValveSoftware/counter-strike_rules_and_regs/blob/main/tournament-operation-requirements.md) · <nagehehenb@gmail.com>
 
 [报名费退款规则与查询 / Entry fee refunds and inquiries](Refund-Policy.md)
