@@ -14,7 +14,7 @@
 > English Version V1.0
 >
 > Organizer and operator: XyraLuneEsports (汐灵电竞)
-> Tier 2 · Open qualification only · VRS consideration sought
+> Tier 2 · Open qualification only
 > Region: Asia
 > Format: All Stages Online
 > Broadcast delay: 240 seconds (4 minutes)
@@ -147,7 +147,7 @@ XyraLuneEsports is committed to delivering high-quality, fair, exciting and mutu
 | Tournament | XLE Spring Pro Cup 2027 |
 | Title | Counter-Strike 2 (CS2) |
 | Organizer | XyraLuneEsports |
-| Tier | Tier 2. The organizer will seek VRS consideration from the top eight onward. Valve determines which matches count toward the rankings. |
+| Tier | Tier 2 · Open qualification only |
 | Region | Asia, as determined by Valve’s regional eligibility rules |
 | Format | All stages online; no centralized offline venue |
 | Roster composition | 5 starting players + 1 substitute per team (only ONE substitute may be registered per team) |

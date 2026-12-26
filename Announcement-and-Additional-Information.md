@@ -26,9 +26,9 @@
 
 ## 参赛方式 / Entry
 
-汐灵电竞主办本届亚洲线上赛，采用 Valve Tier 2 全公开海选赛制。赛区归属按 Valve 亚洲赛区规则认定。八强正赛拟申请 HLTV 收录及 VRS 计分，两者均未获确认。
+汐灵电竞主办本届亚洲线上赛，采用 Valve Tier 2 全公开海选赛制。赛区归属按 Valve 亚洲赛区规则认定。八强正赛的 HLTV 收录尚未确认。
 
-XyraLuneEsports organizes this online Asian tournament under the Valve Tier 2 framework. Entry is entirely through open qualification. Valve’s Asia region rules determine eligibility. HLTV coverage and VRS inclusion are sought for the top eight only. Neither is confirmed.
+XyraLuneEsports organizes this online Asian tournament under the Valve Tier 2 framework. Entry is entirely through open qualification. Valve’s Asia region rules determine eligibility. HLTV coverage for the top eight has not been confirmed.
 
 所有阶段均为线上赛，无 LAN 场地或赴赛签证要求，签证区域不适用。5EPlay 提供比赛平台、服务器及反作弊服务。直播延迟 240 秒。
 
