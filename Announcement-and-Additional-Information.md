@@ -28,7 +28,7 @@
 
 ## 参赛方式 / Entry
 
-汐灵电竞主办本届亚洲线上赛，采用 Valve Tier 2 全公开海选赛制。赛区归属按 Valve 亚洲赛区规则认定。八强正赛的 HLTV 收录尚未确认。
+汐灵电竞主办本届亚洲线上赛，采用 Valve Tier 2 全公开海选赛制。赛区归属按 Valve 亚洲赛区规则认定。
 
 XyraLuneEsports organizes this online Asian tournament under the Valve Tier 2 framework. Entry is entirely through open qualification. Valve’s Asia region rules determine eligibility. HLTV coverage for the top eight has not been confirmed.
 
