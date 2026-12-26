@@ -14,14 +14,13 @@
 
 ---
 
-## Important participation requirements — branding, integrity and legal compliance
+## Important participation requirements — branding and integrity
 
 > [!IMPORTANT]
 > **All participating teams, players and other participants must comply with the following requirements.**
 
 1. **Obtain approval before broadcast.** Jerseys, other apparel and all branding that may appear on broadcast must be submitted to XyraLuneEsports for review and approved before display. This review may extend to team names. It focuses on sponsorships or promotions prohibited under Chinese law, particularly those involving gambling, blockchain, in-game skins or case-opening services. XyraLuneEsports may revise the scope of review or add other categories.
 2. **Sanctions from other competitions may apply.** If Valve or another tournament organizer sanctions a team, player or other individual for an integrity or conduct violation, XyraLuneEsports may, after verification, impose a comparable sanction under this rulebook.
-3. **Comply with local laws online and offline.** XyraLuneEsports may sanction any team, player or other individual whose conduct is found to violate the laws or regulations of the host jurisdiction. This includes, without limitation, posts and other activity on social media and similar platforms.
 
 ---
 
