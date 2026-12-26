@@ -52,9 +52,9 @@ All dates are in 2027, Beijing time (UTC+8). See the rulebook and official sched
 
 Up to 64 teams are admitted in [public timestamp order](https://docs.google.com/spreadsheets/d/1-h8c4s-q1hsk8vDBSrMi9Ur-BNLvLEcThUKRaTu75v8/edit). Additional teams join the waiting list in submission order. Each team registers five starters and one substitute. All players need a 5EPlay account in good standing.
 
-满额时海选按 64 → 32 → 16 → 8 进行。八强全部从胜者组开始双败淘汰，除 BO5 总决赛外均为 BO3，共 14 个系列赛。
+满额时海选按 64 → 32 → 16 → 8 进行。八强全部从胜者组开始双败淘汰，包括总决赛在内均为 BO3，共 14 个系列赛。
 
-A full qualifier runs from 64 to 32 to 16 to 8 teams. All eight qualifiers start in the upper bracket of the double-elimination main event. The 14 series are BO3 except for the BO5 grand final.
+A full qualifier runs from 64 to 32 to 16 to 8 teams. All eight qualifiers start in the upper bracket of the double-elimination main event. All 14 series, including the grand final, are BO3.
 
 ## 邀请与种子 / Invitations and seeding
 

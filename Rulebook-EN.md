@@ -159,9 +159,9 @@ XyraLuneEsports is committed to delivering high-quality, fair, exciting and mutu
 
 **Open qualifier.** The 64 teams play three BO1 single-elimination rounds (64 → 32 → 16 → 8), for 56 matches. Winners advance and losers are eliminated.
 
-**Main event.** All eight qualifiers start in the upper bracket of a double-elimination bracket. Before the grand final, upper-bracket losers enter the lower bracket and lower-bracket losers are eliminated. All matches except the grand final are BO3.
+**Main event.** All eight qualifiers start in the upper bracket of a double-elimination bracket. Before the grand final, upper-bracket losers enter the lower bracket and lower-bracket losers are eliminated. All matches including the grand final are BO3.
 
-**Grand final.** The upper and lower bracket winners play one BO5 starting at 0–0. The first team to win three maps takes the title.
+**Grand final.** The upper and lower bracket winners play one BO3 starting at 0–0. The first team to win two maps takes the title.
 
 <a id="xle-6"></a>
 
@@ -346,7 +346,7 @@ Based on the scheduled start and veto times, the following escalating measures a
 - Not ready within 5 minutes after the veto begins: 3 penalty points; if still not started by the scheduled start, a further 3 penalty points may be given for each additional 5 minutes of delay.
 - Unable to begin the veto or match after 10 minutes of lateness: side-selection right is forfeited and the opponent chooses the starting side.
 - Not ready to start 5 minutes after the scheduled start: 3 penalty points, and the opponent may choose the starting side.
-- Unable to start 10 minutes after the scheduled start: deemed a forfeit—the team forfeits the whole match in a BO1, or the first map in a BO3/BO5.
+- Unable to start 10 minutes after the scheduled start: deemed a forfeit—the team forfeits the whole match in a BO1, or the first map in a BO3.
 - Still unable to start 30 minutes after the scheduled start: deemed to forfeit the entire series, and the opponent wins by official default.
 The team must explain its lateness or absence to Officials; where the grounds are improper, an additional ban from this or future events may be imposed. Problems with a team's own network, equipment or account do not constitute grounds for exemption.
 
@@ -436,7 +436,7 @@ The online veto takes place in the official room or operations group, with only 
 6. Team B bans the last unplayed map;
 7. the sole remaining map is the match map, and the starting side is decided by a knife round.
 
-**BO3 (Main event except the Grand Final):** the higher seed chooses to be Team A or Team B, then in order:
+**BO3 (Main event including the Grand Final):** the higher seed chooses to be Team A or Team B, then in order:
 
 1. Team A bans a map;
 2. Team B bans a map;
@@ -445,16 +445,6 @@ The online veto takes place in the official room or operations group, with only 
 5. Team A removes one of the remaining maps;
 6. Team B removes one of the remaining maps;
 7. the remaining map is the decider (if needed), with the starting side decided by a knife round.
-
-**BO5 (Grand Final only):** the higher seed chooses to be Team A or Team B, then in order:
-
-1. Team A bans a map;
-2. Team B bans a map;
-3. Team A picks Map 1, Team B chooses the side;
-4. Team B picks Map 2, Team A chooses the side;
-5. Team A picks Map 3, Team B chooses the side;
-6. Team B picks Map 4, Team A chooses the side;
-7. the remaining map is Map 5, the decider (if needed), with the side decided by a knife round.
 
 <a id="xle-28"></a>
 
@@ -484,7 +474,7 @@ Where the event is clearly attributable to a player's own action (for example, a
 
 ## 2.9  Between-map Breaks
 
-The standard online break between maps is 10 minutes; in a BO5 series, the break after Map 3 and before Map 4 is 15 minutes, while all other between-map breaks are 10 minutes. Officials may extend breaks for broadcast, technical or operational needs, subject to notice. Players must be ready immediately when the break ends; lateness is handled under Section 1.13.3.
+The standard online break between maps is 10 minutes. Officials may extend breaks for broadcast, technical or operational needs, subject to notice. Players must be ready immediately when the break ends; lateness is handled under Section 1.13.3.
 
 <a id="xle-32"></a>
 
@@ -850,13 +840,12 @@ Officials may postpone or refuse a team's entry to a match until online integrit
 | --- | --- | --- | --- |
 | Qualifier | See schedule | 64 teams, BO1 single elimination | 8 advance |
 | Top eight | See schedule | Double elimination, BO3 | Both bracket winners advance |
-| Grand final | See schedule | BO5 | Determines champion |
+| Grand final | See schedule | BO3 | Determines champion |
 
 **Veto process (160 seconds per step, random on timeout; bans/picks cannot be withdrawn)**
 
 - BO1 (7 maps): A ban → B ban → A ban → B ban → A ban → B ban; the 1 remaining map is played, sides by knife round.
 - BO3: A ban → B ban → A picks Map 1 (B picks side) → B picks Map 2 (A picks side) → A ban → B ban; the remainder is the decider (sides by knife round).
-- BO5: A ban → B ban → A picks Map 1 (B side) → B picks Map 2 (A side) → A picks Map 3 (B side) → B picks Map 4 (A side); the remainder is Map 5 decider (sides by knife round).
 <a id="xle-82"></a>
 
 # Appendix C  Tournament Timeline (Beijing Time, UTC+8)
@@ -871,7 +860,7 @@ Officials may postpone or refuse a team's entry to a match until online integrit
 | 2027-01-22 | Upper bracket round 1 (4 BO3s) |
 | 2027-01-23 | Lower bracket round 1 and upper bracket semifinals (4 BO3s total) |
 | 2027-01-24 | Lower bracket rounds 2 and 3 and upper bracket final (4 BO3s total) |
-| 2027-01-25 | Lower bracket final (BO3) and grand final (BO5) |
+| 2027-01-25 | Lower bracket final (BO3) and grand final (BO3) |
 
 | Within 30 working days after | Prize paid to team corporate account by placement (taxes borne by team) |
 
@@ -888,7 +877,7 @@ The table below is the first-instance baseline; Officials may aggravate or mitig
 | Late check-in / not in voice & proctoring | Warning to 3 penalty points, escalating per Section 1.13.3 |
 | 5 minutes late to veto | 3 penalty points |
 | 10 minutes late | Side-selection right forfeited |
-| Cannot start 10 minutes after scheduled time | Forfeit whole match (BO1) / first map (BO3·BO5) |
+| Cannot start 10 minutes after scheduled time | Forfeit whole match (BO1) / first map (BO3) |
 | Cannot start 30 minutes after scheduled time | Forfeit entire series; opponent wins by default |
 | Refusing / interrupting screen share or camera | 1–3 penalty points; match loss in serious cases |
 | Running unauthorized software / overlay / remote tool | 1–3 penalty points; cheating-nature cases under Section 5.2 |
