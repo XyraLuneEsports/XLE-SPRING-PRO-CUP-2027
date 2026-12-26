@@ -61,15 +61,11 @@
   - [2.11  Pauses](#xle-33)
   - [2.12  Disconnection and Network Failure](#xle-34)
   - [2.13  Player Settings](#xle-35)
-  - [2.14  Online Coach](#xle-36)
 - [3  Online Participation Requirements](#xle-37)
   - [3.1  Self-provided Equipment and Peripherals](#xle-38)
   - [3.2  Network Requirements and Responsibility](#xle-39)
-  - [3.3  Match Environment](#xle-40)
   - [3.4  Anti-cheat and Platform Client](#xle-41)
   - [3.5  Identity Verification and Pre-match Check-in](#xle-42)
-  - [3.6  Permitted Software and Network Access](#xle-43)
-  - [3.7  Proctoring: Screen Share, Camera and Screen Recording](#xle-44)
   - [3.8  Compliance with Instructions and Checks](#xle-45)
   - [3.9  Media and Online Interviews](#xle-46)
   - [3.10  Online Conduct and On-camera Standards](#xle-47)
@@ -86,7 +82,6 @@
 - [5  Violations and Penalties](#xle-58)
   - [5.1  Definition and Scope of Penalties](#xle-59)
   - [5.2  Cheating](#xle-60)
-  - [5.3  Doping](#xle-61)
   - [5.4  Alcohol and Substances](#xle-62)
   - [5.5  Betting](#xle-63)
   - [5.6  Match Manipulation](#xle-64)
@@ -97,11 +92,7 @@
   - [6.2  Entry to the Online Match Area and Access](#xle-69)
   - [6.3  Pre-match Preparation and Technical Checklist](#xle-70)
   - [6.4  Match Equipment and Peripherals](#xle-71)
-  - [6.5  Storage Devices, Virtual Machines and Remote Tools](#xle-72)
-  - [6.6  Permitted Software and Network Access](#xle-73)
-  - [6.7  SOCD, Macros and Automated Input](#xle-74)
   - [6.8  Electronic Devices and Paper Materials](#xle-75)
-  - [6.9  Voice Communication and Recording Retention](#xle-76)
   - [6.10  Leaving the Match Area and Reconnecting](#xle-77)
   - [6.11  Remote Checks](#xle-78)
   - [6.12  Consequences of Violation](#xle-79)
@@ -221,7 +212,7 @@ To keep competition as fair as possible, the Tournament Administration may chang
 
 ### 1.3.5  Privacy and Recording
 
-Without the permission of the other party and Officials, players are strictly forbidden from privately recording, distributing or publishing voice conversations between players and Officials or between players and opponents (violators face a long-term ban). For the purposes of tournament management, refereeing, proctoring, disciplinary investigation and compliance archiving, Officials may record official voice channels, match rooms and proctoring footage as permitted by these rules; the retention scope is set out in Section 6.9.
+Without the permission of the other party and Officials, players are strictly forbidden from privately recording, distributing or publishing voice conversations between players and Officials or between players and opponents (violators face a long-term ban). For the purposes of tournament management, refereeing, proctoring, disciplinary investigation and compliance archiving, Officials may record official voice channels, match rooms and proctoring footage as permitted by these rules.
 
 ### 1.3.6  Match Time
 
@@ -284,7 +275,7 @@ If the main event takes place, prizes are paid to the team's corporate account w
 
 ## 1.10  Voice Communication
 
-Online matches use the officially designated voice software and channels [official voice channels, per the pre-event announcement], which Officials may require to be changed. In each match, only the 5 starting players and 1 registered coach may be present in the official voice channel (coach communication limits are set out in Section 2.14); the substitute and other accompanying personnel must stay in a separate waiting channel and may enter only with official permission. Players must join voice channels under their registered nicknames.
+Online matches use the officially designated voice software and channels [official voice channels, per the pre-event announcement], which Officials may require to be changed. In each match, only the 5 starting players and 1 registered coach may be present in the official voice channel; the substitute and other accompanying personnel must stay in a separate waiting channel and may enter only with official permission. Players must join voice channels under their registered nicknames.
 
 <a id="xle-18"></a>
 
@@ -502,7 +493,7 @@ In-game chat may be used only to communicate with the Tournament Administration 
 
 **Tactical timeout:** each team may call 3 tactical timeouts per map in regulation, each no longer than 30 seconds; on entering overtime, remaining regulation timeouts are cleared and each team receives one 30-second timeout per overtime. A tactical timeout is called by typing "!tac" in chat (or via the platform pause function) and takes effect only during freeze time.
 
-**Technical timeout:** a player may call a technical timeout for problems preventing normal play, with no limit on number. It is called by typing "!tech" in chat with an immediate explanation; it may be requested at any time but takes effect only at the next freeze time (i.e., the start of the next round). During a technical timeout, players may communicate only with the Tournament Administration and may not discuss tactics with the coach or teammates (coach rules: Section 2.14).
+**Technical timeout:** a player may call a technical timeout for problems preventing normal play, with no limit on number. It is called by typing "!tech" in chat with an immediate explanation; it may be requested at any time but takes effect only at the next freeze time (i.e., the start of the next round). During a technical timeout, players may communicate only with the Tournament Administration and may not discuss tactics with the coach or teammates.
 
 <a id="xle-34"></a>
 
@@ -537,7 +528,7 @@ Overlays displaying system or performance information in game—such as Discord 
 
 ### 2.13.5  Device Drivers
 
-Pre-installed or pre-programmed unauthorized macros through keyboard, mouse or sound-card drivers are prohibited and treated as cheating (see also Section 6.7).
+Pre-installed or pre-programmed unauthorized macros through keyboard, mouse or sound-card drivers are prohibited and treated as cheating.
 
 ### 2.13.6  Prohibited Conduct
 
@@ -565,14 +556,6 @@ Deliberate exploitation of any bug, glitch or game error is strictly prohibited.
 
 Players must disable the Steam Overlay and set their Steam status to offline during matches; the match account must match the registered account.
 
-<a id="xle-36"></a>
-
-## 2.14  Online Coach
-
-In official matches, each team may have 1 registered coach in the official voice channel. The coach may communicate with players only during tactical timeouts, technical timeouts (when permitted) and half-time breaks; the coach must stay muted during live rounds and is strictly forbidden from calling positions, commanding or passing any information, and from shouting or causing emotional disruption.
-
-For a coach communication violation, the referee first issues a warning valid for the whole match; a repeat results in removal from the voice channel and suspension of coaching rights for the remainder of the match, and play may be briefly paused while the coach is removed. Where the violation directly and materially affects the match, the coach and team are penalized together more severely. Teams that violate repeatedly will be pre-warned, after which the first violation may result in immediate ejection. Officials keep records of coach warnings for subsequent disciplinary review.
-
 <a id="xle-37"></a>
 
 # 3  Online Participation Requirements
@@ -593,16 +576,6 @@ No equipment is provided centrally for the online event. Players provide and set
 - Proxies, VPNs or accelerator nodes used to bypass anti-cheat, tamper with routing or evade regional restrictions are prohibited; where a compliant acceleration tool is genuinely needed, it must be declared and approved before the match.
 - No bandwidth-heavy downloads, streaming or screen-casting that could cause latency or packet loss may run on the local network during a match.
 - Personal network failures are governed by Section 2.12 and in principle do not justify a pause, replay or exemption.
-<a id="xle-40"></a>
-
-## 3.3  Match Environment
-
-- Players must compete in an independent, enclosed and quiet space; throughout the match only the registered starting player may be present, and no other person may enter, watch, prompt, play for them or co-operate.
-- In principle only one match monitor is allowed; no match-related information may be displayed on any additional screen such as a second monitor, TV, tablet or phone.
-- Phones, smartwatches, tablets and similar devices must be muted and placed out of the player's sight and reach during the match; they may be briefly used only with official approval for Steam Guard verification and put back immediately afterward.
-- The desk and match area must be tidy, with no paper, device or screen that could convey match information.
-- Where a camera is required, the face must be well-lit and clearly visible, and may not be covered throughout by a hat, mask, headscarf, long hair or headset band; no device capable of playing external sound may be worn.
-- Headsets may carry only game sound and official/team voice and no external communication; Officials may require a player to show how the headset is worn or to adjust it.
 <a id="xle-41"></a>
 
 ## 3.4  Anti-cheat and Platform Client
@@ -617,28 +590,6 @@ Players must install, update and run throughout the 5EPlay official platform (ma
 - Players must join the official voice channel and proctoring meeting 30 minutes before the start to complete check-in and cooperate with roll call, camera and peripheral checks.
 - Match nicknames must match the registered roster; Officials may require a player to temporarily use a nickname in a specified format for identification.
 - Anyone unable to pass identity verification, refusing verification or replaced by another person may not start the match; serious cases are treated as account-sharing / cheating.
-<a id="xle-43"></a>
-
-## 3.6  Permitted Software and Network Access
-
-During official matches, only the following software may run: Steam, Counter-Strike 2, the officially designated voice software, approved peripheral drivers, and event/proctoring programs expressly authorized by Officials. All other applications and background processes must be closed unless specially approved. Players may not:
-
-- install or download any software without permission;
-- use remote-desktop, remote-control or remote-assistance software;
-- use virtual machines, emulators, Android subsystems, multi-instance or screen-casting environments;
-- use third-party communication software to convey match information;
-- use unauthorized overlays or performance-monitoring software displaying extra game/system information;
-- disable or interfere with security, monitoring or anti-cheat system services;
-- share the network with a cheating device, or connect to external networks / self-built hotspots so other devices can obtain match information.
-<a id="xle-44"></a>
-
-## 3.7  Proctoring: Screen Share, Camera and Screen Recording
-
-- Players must join the proctoring meeting as required and share **all monitors** (including the taskbar, system tray and a second screen, if any); sharing only the game window is not permitted.
-- Where a camera or phone side-view is required, it must be set at the specified angle so that the player, hands, screen and desk environment are all visible at once.
-- Every player on every team must make a **local screen recording** of their entire match (including game image and system sound) and retain it for at least 7 days after that match; when requested by Officials, a clear, complete, unedited original recording must be submitted within 30 minutes.
-- Officials may randomly inspect process lists, background programs, peripherals, desk and camera before, during and after matches, and players must cooperate unconditionally.
-- Refusing or interrupting screen share or camera without proper grounds, or refusing to submit / submitting an edited recording, may incur penalty points, a match loss up to disqualification.
 <a id="xle-45"></a>
 
 ## 3.8  Compliance with Instructions and Checks
@@ -774,12 +725,6 @@ Communicating with persons not in the current match to obtain information is pro
 
 Where such a violation is found during the event, relevant match results are voided, the person is disqualified and receives no prize. Officials may inspect players and their equipment without prior notice by various means (including remote checks, anti-cheat back-end, recording review and proctoring footage), and players may not refuse.
 
-<a id="xle-61"></a>
-
-## 5.3  Doping
-
-Stimulant-controlled substances used to enhance competitive performance are strictly prohibited, including but not limited to amphetamines (e.g., Evekeo), dexmethylphenidate/methylphenidate products (e.g., Adderall, Ritalin, Concerta), dextroamphetamine products (e.g., Dexedrine), lisdexamfetamine (Vyvanse), modafinil and armodafinil. Refusing a doping test when requested is treated as a prohibited-substance violation. A player who must use a medication containing the above for treatment must provide medical certification and declare it no later than two weeks before the start. All doping cases are determined individually by the Organizer.
-
 <a id="xle-62"></a>
 
 ## 5.4  Alcohol and Substances
@@ -838,7 +783,7 @@ For each online match, teams enter the controlled state at least 30 minutes befo
 - Connecting to the official match and voice servers;
 - Network and latency checks;
 - Anti-cheat and proctoring (screen share/camera) in place;
-- Closing unauthorized programs listed in Section 3.6;
+- Closing unauthorized programs;
 - Pre-match warm-up.
 Delays caused by a team's own reasons (lateness, late submission of configs/materials) earn no extra preparation time. Players must report any problem found during preparation immediately; before the start, each player and the captain confirm settings are checked and known issues reported. This confirmation does not remove the right to separately report faults that could not reasonably be found in preparation or that arise only during the match.
 
@@ -848,35 +793,11 @@ Delays caused by a team's own reasons (lateness, late submission of configs/mate
 
 Self-provided keyboards, mice, mousepads, in-ear headsets, sound cards and other peripherals are all subject to official check and approval. Officials may reject or require temporary removal of equipment that: was not declared/approved, cannot be properly checked, poses a technical or security risk, contains a prohibited function, or may confer an unfair advantage. Spare peripherals must be kept outside the match space and retrieved only with authorization; players may not delay due to unusable/failed personal peripherals and must switch to a compliant replacement immediately. Without an official's permission, players may not change system settings or disconnect, reconnect, move or interfere with the match computer, monitor, audio devices, network cable, power supply or other equipment.
 
-<a id="xle-72"></a>
-
-## 6.5  Storage Devices, Virtual Machines and Remote Tools
-
-Personal storage devices—USB drives, portable SSD/HDD, memory cards—may not be connected to the match computer, and virtual machines, emulators, remote desktop, remote assistance and screen-casting environments that could introduce external information or operation are prohibited. Configs and required drivers are submitted through official channels by the official deadline; any manual installation/configuration must be under official supervision or remote verification. Match devices and login accounts are for the designated person only, may not be shared between players, and may not connect to unauthorized computers/devices. A phone may be used only with approval for Steam Guard and must be remotely verified and put back in place afterward.
-
-<a id="xle-73"></a>
-
-## 6.6  Permitted Software and Network Access
-
-During official matches, only Steam, Counter-Strike 2, the official voice client, approved peripheral drivers and event/proctoring programs expressly authorized by Officials may remain open or running; all other applications and background processes must be closed. Players may not install/download unlicensed software, use remote-access software, use third-party communication software, use unauthorized overlays or performance monitors, or disable/interfere with security/monitoring/anti-cheat services. Except as authorized by an official, players may not access external networks unrelated to the match or share their network with other devices during the match.
-
-<a id="xle-74"></a>
-
-## 6.7  SOCD, Macros and Automated Input
-
-Simultaneous Opposite Cardinal Direction (SOCD) input is strictly prohibited, including Snap Tap, Rappy Snappy and any hardware, software, firmware, driver or keyboard configuration that cancels, suppresses or auto-releases a directional input to produce an equivalent effect. Except as expressly permitted, macros, multi-action bindings or any function that automatically performs multiple in-game actions are prohibited. Where a prohibited function is found pre-match, Officials may require it disabled, reject the device and investigate further; if prohibited SOCD or automated input is detected enabled during an official match, the team loses that map by default; aggravated cases such as repetition or deliberate concealment may result in loss of the match or disqualification.
-
 <a id="xle-75"></a>
 
 ## 6.8  Electronic Devices and Paper Materials
 
 During the controlled period, usable phones, watches of any kind, tablets, laptops, audio/video recorders, wireless headsets and other unauthorized electronic devices are prohibited in the match space; they must be powered off or muted and placed out of sight and reach until the match is released. A device genuinely needed between maps requires leaving the seat with explicit permission and must be put back before returning. Electronic hand warmers and medical devices may be used only after a pre-match check and approval. Paper tactical materials and notebooks may be used in reasonable quantity but are subject to check; the coach may view/use them only during communication-permitted timeouts and may not convey them by gesture/display during no-communication periods. Non-essential bags, clothing and items must be kept outside the match space.
-
-<a id="xle-76"></a>
-
-## 6.9  Voice Communication and Recording Retention
-
-The officially designated voice server is the only voice tool permitted during matches. The match channel may contain only the 5 starting players and 1 registered coach, joining under registered nicknames. The coach may communicate only during the periods allowed by Section 2.14; during a technical timeout, player–coach communication is prohibited unless an event official expressly authorizes it. Players and coaches may not communicate with unauthorized persons during the controlled period by voice, text, gesture, signal or any other means. Officials may record official voice for tournament management, coach-limit checks, protest investigation, integrity/disciplinary matters and legal compliance; recordings are normally retained for up to 180 days from the end of the event, but where a protest, investigation, payment dispute or legal matter is unresolved, relevant recordings may be retained until final resolution. Access is limited to authorized event, integrity and legal personnel; recordings are not disclosed except with authorization/consent or as required by law, and are handled under applicable privacy law and the Organizer's privacy statement.
 
 <a id="xle-77"></a>
 
