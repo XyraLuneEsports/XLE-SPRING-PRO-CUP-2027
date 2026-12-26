@@ -4,8 +4,11 @@
 
 **XyraLuneEsports（汐灵电竞） · 亚洲 Asia · Counter-Strike 2 · 2027.01.14–01.25 · UTC+8**
 
-[报名 / Register](https://docs.google.com/forms/d/e/1FAIpQLSeGFACk6r9ODFC3m_PznvHpd46Lo_Jo8UDyNprbRsSNZ4eFfA/viewform) · [报名公示 / Registered teams](https://docs.google.com/spreadsheets/d/1-h8c4s-q1hsk8vDBSrMi9Ur-BNLvLEcThUKRaTu75v8/edit) · [中文规则书](Rulebook-CN.md) · [English rulebook](Rulebook-EN.md)
+报名 / Register
 
+https://docs.google.com/forms/d/e/1FAIpQLSeGFACk6r9ODFC3m_PznvHpd46Lo_Jo8UDyNprbRsSNZ4eFfA/viewform
+
+[报名公示 / Registered teams](https://docs.google.com/spreadsheets/d/1-h8c4s-q1hsk8vDBSrMi9Ur-BNLvLEcThUKRaTu75v8/edit) · [中文规则书](Rulebook-CN.md) · [English rulebook](Rulebook-EN.md)
 
 ## 参赛方式 / Entry
 

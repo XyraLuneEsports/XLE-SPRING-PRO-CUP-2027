@@ -1,7 +1,8 @@
 # XLE Spring Pro Cup 2027 · 战队报名 / Team Registration
 
+## 填写报名表 / Register your team
 
-## [填写报名表 / Register your team](https://docs.google.com/forms/d/e/1FAIpQLSeGFACk6r9ODFC3m_PznvHpd46Lo_Jo8UDyNprbRsSNZ4eFfA/viewform)
+https://docs.google.com/forms/d/e/1FAIpQLSeGFACk6r9ODFC3m_PznvHpd46Lo_Jo8UDyNprbRsSNZ4eFfA/viewform
 
 每支战队由一名代表提交报名表。  
 One representative per team should submit the form.

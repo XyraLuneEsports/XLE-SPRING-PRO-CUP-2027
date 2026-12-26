@@ -1,6 +1,5 @@
 # XLE Spring Pro Cup 2027
 
-
 ## Counter-Strike 2 Online Competition Rulebook
 
 > English Version V1.0
@@ -312,7 +311,11 @@ The following eligibility standards apply uniformly and transparently to all par
 
 Each team consists of 5 starting players and 1 substitute; **only ONE substitute may be registered per team in this Tournament**. All players must hold a 5EPlay account in good standing and normal working order. Open registration is submitted through the official form; registration order is determined by the form submission timestamp and is displayed in real time in a public read-only table that anyone may inspect. After registering, teams must submit verification materials to the official email <nagehehenb@gmail.com> within 48 hours; slots are not retained for teams that fail to submit on time. Open registration is capped at 64 teams; teams beyond the cap enter a waiting list in submission order.
 
-[Team registration form](https://docs.google.com/forms/d/e/1FAIpQLSeGFACk6r9ODFC3m_PznvHpd46Lo_Jo8UDyNprbRsSNZ4eFfA/viewform) · [Public register](https://docs.google.com/spreadsheets/d/1-h8c4s-q1hsk8vDBSrMi9Ur-BNLvLEcThUKRaTu75v8/edit)
+Team registration form
+
+https://docs.google.com/forms/d/e/1FAIpQLSeGFACk6r9ODFC3m_PznvHpd46Lo_Jo8UDyNprbRsSNZ4eFfA/viewform
+
+[Public register](https://docs.google.com/spreadsheets/d/1-h8c4s-q1hsk8vDBSrMi9Ur-BNLvLEcThUKRaTu75v8/edit)
 
 One representative registers each team. The contact nickname, team role, Discord username, WeChat ID and requests for 5EPlay registration assistance are for event staff only. A Discord username is required. WeChat ID is optional.
 

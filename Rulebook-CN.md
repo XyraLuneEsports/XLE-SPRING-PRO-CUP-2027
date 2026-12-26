@@ -1,6 +1,5 @@
 # XLE Spring Pro Cup 2027
 
-
 ## 汐灵电竞春季职业杯 · Counter-Strike 2 线上赛规则书
 
 > 中文版 V1.0
@@ -312,7 +311,11 @@ XyraLuneEsports 拥有本赛事全部比赛的转播权。参赛队伍不得拒�
 
 每支队伍由 5 名首发选手及 1 名替补组成，**本赛事仅允许每队报名 1 名替补**；所有选手均须持有状态良好、可正常使用的 5EPlay 账号。公开报名通过官方报名表单提交，报名顺序以表单提交时间戳为准，并在公开只读表格中实时公示、可被任何人查验。报名后须在 48 小时内向官方邮箱 <nagehehenb@gmail.com> 提交队伍核验材料，逾期未提交者名额不予保留。公开报名上限为 64 支队伍，超出上限者按提交顺序进入候补序列。
 
-[战队报名表](https://docs.google.com/forms/d/e/1FAIpQLSeGFACk6r9ODFC3m_PznvHpd46Lo_Jo8UDyNprbRsSNZ4eFfA/viewform) · [报名公示](https://docs.google.com/spreadsheets/d/1-h8c4s-q1hsk8vDBSrMi9Ur-BNLvLEcThUKRaTu75v8/edit)
+战队报名表
+
+https://docs.google.com/forms/d/e/1FAIpQLSeGFACk6r9ODFC3m_PznvHpd46Lo_Jo8UDyNprbRsSNZ4eFfA/viewform
+
+[报名公示](https://docs.google.com/spreadsheets/d/1-h8c4s-q1hsk8vDBSrMi9Ur-BNLvLEcThUKRaTu75v8/edit)
 
 每队由一名代表报名。联系人昵称、队内身份、Discord 用户名、微信号及 5EPlay 注册协助需求仅供赛事管理方使用。Discord 用户名必填，微信号选填。
 
