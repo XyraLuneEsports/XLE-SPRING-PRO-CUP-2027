@@ -6,25 +6,6 @@
 
 [报名 / Register](https://docs.google.com/forms/d/e/1FAIpQLSeGFACk6r9ODFC3m_PznvHpd46Lo_Jo8UDyNprbRsSNZ4eFfA/viewform) · [报名公示 / Registered teams](https://docs.google.com/spreadsheets/d/1-h8c4s-q1hsk8vDBSrMi9Ur-BNLvLEcThUKRaTu75v8/edit) · [中文规则书](Rulebook-CN.md) · [English rulebook](Rulebook-EN.md)
 
-> [!WARNING]
-> **重要｜正赛取消与报名费全额退款**
->
-> 若主办方正式宣布取消赛事，适用以下安排。
->
-> - **所有已缴费队伍均可获得 100% 报名费退款，包括海选已淘汰的队伍。** 主办方将在取消公告发布后 7 个工作日内原路退回全部报名费。
-> - **人民币 70,000 元奖金池以八强正赛实际举行为发放条件。** 规则书中的奖金分配及支付安排仅在正赛实际举行时适用。
-> - XyraLuneEsports 将通过官方渠道发布取消公告并公布退款进度。
-
-> [!WARNING]
-> **Important — Main event cancellation and full entry fee refunds**
->
-> If the organizer formally cancels the tournament, the following terms apply.
->
-> - **Every team that paid the entry fee will receive a 100% refund, including teams eliminated in the open qualifier.** The organizer will refund the full fee to the original payment method within seven business days after the cancellation announcement.
-> - **Payment of the CNY 70,000 prize pool is conditional on the main event taking place.** The prize distribution and payment terms in the rulebook apply only if the main event takes place.
-> - XyraLuneEsports will announce the cancellation and publish refund progress through its official channels.
-
-**[报名费退款规则与查询 / Entry fee refunds and inquiries](Refund-Policy.md)**
 
 ## 参赛方式 / Entry
 
@@ -95,3 +76,5 @@ There are no direct invitations, so direct-invitation disqualification criteria 
 Under rulebook section 1.9, prizes are paid to each winning team’s designated corporate account within 30 business days after the tournament ends. Teams bear applicable taxes. There are no appearance fees, travel subsidies, revenue shares or other participation payments.
 
 [Valve 赛事注册说明 / Registration statement](Valve-License.md) · [Valve 赛事运营要求 / Tournament Operation Requirements](https://github.com/ValveSoftware/counter-strike_rules_and_regs/blob/main/tournament-operation-requirements.md) · <nagehehenb@gmail.com>
+
+[报名费退款规则与查询 / Entry fee refunds and inquiries](Refund-Policy.md)

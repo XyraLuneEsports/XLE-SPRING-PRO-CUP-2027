@@ -1,15 +1,5 @@
 # XLE Spring Pro Cup 2027
 
-> [!WARNING]
-> **Important — Main event cancellation and full entry fee refunds**
->
-> If the organizer formally cancels the tournament, the following terms apply.
->
-> - **Every team that paid the entry fee will receive a 100% refund, including teams eliminated in the open qualifier.** The organizer will refund the full fee to the original payment method within seven business days after the cancellation announcement.
-> - **Payment of the CNY 70,000 prize pool is conditional on the main event taking place.** The prize distribution and payment terms below apply only if the main event takes place.
-> - XyraLuneEsports will announce the cancellation and publish refund progress through its official channels.
-
-**[Entry fee refunds and inquiries](Refund-Policy.md)**
 
 ## Counter-Strike 2 Online Competition Rulebook
 
@@ -992,3 +982,5 @@ The table below is the first-instance baseline; Officials may aggravate or mitig
 - **Effect:** the on-site ruling and match result remain in effect during appeal; where a genuine error exists, Officials correct and announce it separately.
 - **Finality:** the Tournament Administration's ruling on a dispute is final.
 - **Official registration/verification email:** <nagehehenb@gmail.com>; **official operations group/voice channel:** [to be added]; **proctoring meeting:** [to be added].
+
+[Entry fee refunds and inquiries](Refund-Policy.md)

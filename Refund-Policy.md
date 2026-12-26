@@ -1,9 +1,9 @@
 # XLE Spring Pro Cup 2027 · 报名费退款规则 / Entry Fee Refund Policy
 
-> [!IMPORTANT]
-> **赛事取消时，所有已缴费队伍均获全额退款，包括海选已淘汰的队伍。每队人民币 4,700 元，取消公告发布后 7 个工作日内原路退回。**
->
-> **If the tournament is cancelled, every paying team receives a full CNY 4,700 refund, including teams eliminated in the qualifier. Refunds go to the original payment method within seven business days of the cancellation announcement.**
+[!IMPORTANT]
+**赛事取消时，所有已缴费队伍均获全额退款，包括海选已淘汰的队伍。每队人民币 4,700 元，取消公告发布后 7 个工作日内原路退回。**
+
+**If the tournament is cancelled, every paying team receives a full CNY 4,700 refund, including teams eliminated in the qualifier. Refunds go to the original payment method within seven business days of the cancellation announcement.**
 
 ## 中文
 
