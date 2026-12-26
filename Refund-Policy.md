@@ -7,11 +7,10 @@
 
 ## 中文
 
-### 何时取消正赛
+### 赛事取消公告
 
-截至 **2027 年 1 月 21 日 18:00（北京时间，UTC+8）**，若 XyraLuneEsports 仍未收到 HLTV 对八强正赛的收录确认，主办方将取消全部剩余比赛，包括八强正赛及总决赛。届时正赛未举行，按规则书不发放人民币 70,000 元奖金。
 
-主办方将通过官方渠道发布取消公告及退款进度。若主办方因其他原因正式宣布取消本届赛事，同样适用全额退款流程。单纯调整赛程不等于赛事取消。
+主办方将通过官方渠道发布取消公告及退款进度。单纯调整赛程不等于赛事取消。
 
 ### 取消后如何退款
 
@@ -32,11 +31,10 @@
 
 ## English
 
-### When the main event will be cancelled
+### Cancellation notices
 
-If XyraLuneEsports has not received confirmation of HLTV coverage for the eight-team main event by **January 21, 2027 at 18:00 Beijing time (UTC+8)**, the organizer will cancel all remaining matches, including the grand final. As the main event will not take place in this case, the CNY 70,000 prize pool will not be paid under the rulebook.
 
-The organizer will announce cancellation and refund progress through official channels. The same full refund procedure applies if the organizer formally cancels the tournament for another reason. A schedule change alone does not constitute cancellation.
+The organizer will announce cancellation and refund progress through official channels. A schedule change alone does not constitute cancellation.
 
 ### Refunds after cancellation
 

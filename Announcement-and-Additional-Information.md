@@ -9,19 +9,19 @@
 > [!WARNING]
 > **重要｜正赛取消与报名费全额退款**
 >
-> 截至 **2027 年 1 月 21 日 18:00（北京时间，UTC+8）**，若 XyraLuneEsports 仍未收到 HLTV 对八强正赛的收录确认，主办方将取消所有剩余比赛，包括八强正赛及总决赛。
+> 若主办方正式宣布取消赛事，适用以下安排。
 >
 > - **所有已缴费队伍均可获得 100% 报名费退款，包括海选已淘汰的队伍。** 主办方将在取消公告发布后 7 个工作日内原路退回全部报名费。
-> - **人民币 70,000 元奖金池以八强正赛实际举行为发放条件。** 若按本条取消正赛，则不发放赛事奖金。规则书中的奖金分配及支付安排仅在正赛实际举行时适用。
+> - **人民币 70,000 元奖金池以八强正赛实际举行为发放条件。** 规则书中的奖金分配及支付安排仅在正赛实际举行时适用。
 > - XyraLuneEsports 将通过官方渠道发布取消公告并公布退款进度。
 
 > [!WARNING]
 > **Important — Main event cancellation and full entry fee refunds**
 >
-> If XyraLuneEsports has not received confirmation from HLTV that it will cover the eight-team main event by **18:00 Beijing time (UTC+8) on January 21, 2027**, the organizer will cancel all remaining matches, including the main event and grand final.
+> If the organizer formally cancels the tournament, the following terms apply.
 >
 > - **Every team that paid the entry fee will receive a 100% refund, including teams eliminated in the open qualifier.** The organizer will refund the full fee to the original payment method within seven business days after the cancellation announcement.
-> - **Payment of the CNY 70,000 prize pool is conditional on the main event taking place.** No prize money will be paid if the main event is cancelled under this provision. The prize distribution and payment terms in the rulebook apply only if the main event takes place.
+> - **Payment of the CNY 70,000 prize pool is conditional on the main event taking place.** The prize distribution and payment terms in the rulebook apply only if the main event takes place.
 > - XyraLuneEsports will announce the cancellation and publish refund progress through its official channels.
 
 **[报名费退款规则与查询 / Entry fee refunds and inquiries](Refund-Policy.md)**
@@ -47,7 +47,7 @@ All dates are in 2027, Beijing time (UTC+8). See the rulebook and official sched
 | 01.12 | 报名截止，统一缴费，每队人民币 4,700 元 | Registration closes. All teams pay CNY 4,700 per team. |
 | 01.13 | 阵容锁定。自 00:00 起不得主动退赛，拒赛或缺席按场判负 | Roster lock. No voluntary withdrawals from 00:00. Refusal to play or absence results in forfeiture of the affected match. |
 | 01.14 | BO1 单败海选，决出八强 | BO1 single-elimination qualifier for eight places |
-| 01.15–01.21 | 休赛。21 日 18:00 为上述取消条款的判定时间 | No matches. The cancellation deadline above is January 21 at 18:00. |
+| 01.15–01.21 | 休赛 | No matches scheduled. |
 | 01.22 | 胜者组第一轮 | Upper bracket round 1 |
 | 01.23 | 败者组第一轮、胜者组半决赛 | Lower bracket round 1 and upper bracket semifinals |
 | 01.24 | 败者组第二、三轮及胜者组决赛 | Lower bracket rounds 2 and 3 and upper bracket final |

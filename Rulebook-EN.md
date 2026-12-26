@@ -3,10 +3,10 @@
 > [!WARNING]
 > **Important — Main event cancellation and full entry fee refunds**
 >
-> If XyraLuneEsports has not received confirmation from HLTV that it will cover the eight-team main event by **18:00 Beijing time (UTC+8) on January 21, 2027**, the organizer will cancel all remaining matches, including the main event and grand final.
+> If the organizer formally cancels the tournament, the following terms apply.
 >
 > - **Every team that paid the entry fee will receive a 100% refund, including teams eliminated in the open qualifier.** The organizer will refund the full fee to the original payment method within seven business days after the cancellation announcement.
-> - **Payment of the CNY 70,000 prize pool is conditional on the main event taking place.** No prize money will be paid if the main event is cancelled under this provision. The prize distribution and payment terms below apply only if the main event takes place.
+> - **Payment of the CNY 70,000 prize pool is conditional on the main event taking place.** The prize distribution and payment terms below apply only if the main event takes place.
 > - XyraLuneEsports will announce the cancellation and publish refund progress through its official channels.
 
 **[Entry fee refunds and inquiries](Refund-Policy.md)**
