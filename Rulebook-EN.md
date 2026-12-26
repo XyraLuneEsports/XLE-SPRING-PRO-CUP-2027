@@ -145,9 +145,9 @@ XyraLuneEsports is committed to delivering high-quality, fair, exciting and mutu
 | Milestone | Time (Beijing Time) |
 | --- | --- |
 | Announcement and additional information | Dates to be announced, no later than two weeks before qualification begins |
-| Registration | At least one week after announcement. Opening and closing times to be announced |
+| Registration | Opens January 1, 2027, at least one week after the announcement. Closing time to be announced. |
 | Roster lock and publication date of the seeding VRS | As specified in the additional information |
-| Qualifier, top eight and grand final | As listed in the official schedule |
+| Qualifier, top eight and grand final | January 16–21, 2027. See the official schedule for individual stages. |
 
 <a id="xle-5"></a>
 
@@ -923,8 +923,8 @@ Officials may postpone or refuse a team's entry to a match until online integrit
 
 | Date / Period | Milestone |
 | --- | --- |
-| Pre-event | See the event calendar above. Submit verification documents within 48 hours of registration. |
-| All stages | Broadcast delay of 240 seconds |
+| 2027-01-01 | Registration opens. Submit verification documents within 48 hours of registration. |
+| 2027-01-16 to 2027-01-21 | All stages. Broadcast delay of 240 seconds |
 
 | Within 30 working days after | Prize paid to team corporate account by placement (taxes borne by team) |
 
