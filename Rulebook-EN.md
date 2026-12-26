@@ -145,8 +145,8 @@ XyraLuneEsports is committed to delivering high-quality, fair, exciting and mutu
 | Slots | 64 qualifier teams, 8 main-event places, no direct invitations or wildcards |
 | Announcements | [Tournament GitHub repository](https://github.com/XyraLuneEsports/XLE-SPRING-PRO-CUP-2027) |
 | Platform, servers and anti-cheat | 5EPlay |
-| Entry fee | CNY 4,700 per team (provisional), identical for all teams |
-| Prize pool | CNY 70,000 (provisional) |
+| Entry fee | CNY 4,700 per team, identical for all teams |
+| Prize pool | CNY 70,000 |
 
 <a id="xle-4"></a>
 
