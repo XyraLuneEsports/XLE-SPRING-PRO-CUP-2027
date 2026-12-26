@@ -1,5 +1,10 @@
 # XLE-SPRING-PRO-CUP-2027
 
+> [!IMPORTANT]
+> **最低参赛要求：15 支队伍。** 截至 2027 年 1 月 12 日报名截止时（北京时间），若报名队伍少于 15 支，赛事将因未达到最低参赛要求而取消。所有已报名队伍已缴纳的报名费将全额退还。主办方将在取消公告发布后 7 个工作日内原路退款，无需队伍另行申请。
+>
+> **Minimum participation requirement: 15 teams.** If fewer than 15 teams have registered when registration closes on January 12, 2027 (Beijing time), the tournament will be cancelled because the minimum participation requirement has not been met. All registered teams will receive a full refund of any entry fees paid. The organizer will refund the original payment method within seven business days of the cancellation announcement. No refund request is required.
+
 ## 战队报名 / Team Registration
 
 https://docs.google.com/forms/d/e/1FAIpQLSeGFACk6r9ODFC3m_PznvHpd46Lo_Jo8UDyNprbRsSNZ4eFfA/viewform

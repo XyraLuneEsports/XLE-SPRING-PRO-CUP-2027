@@ -1,5 +1,8 @@
 # XLE Spring Pro Cup 2027
 
+> [!IMPORTANT]
+> **Minimum participation requirement: 15 teams.** If fewer than 15 teams have registered when registration closes on January 12, 2027 (Beijing time), the tournament will be cancelled because the minimum participation requirement has not been met. All registered teams will receive a full refund of any entry fees paid. The organizer will refund the original payment method within seven business days of the cancellation announcement. No refund request is required.
+
 ## Counter-Strike 2 Online Competition Rulebook
 
 > English Version V1.0

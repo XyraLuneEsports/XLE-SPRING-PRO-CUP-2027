@@ -1,5 +1,10 @@
 # XLE Spring Pro Cup 2027 · 报名费退款规则 / Entry Fee Refund Policy
 
+> [!IMPORTANT]
+> **最低参赛要求：15 支队伍。** 截至 2027 年 1 月 12 日报名截止时（北京时间），若报名队伍少于 15 支，赛事将因未达到最低参赛要求而取消。所有已报名队伍已缴纳的报名费将全额退还。主办方将在取消公告发布后 7 个工作日内原路退款，无需队伍另行申请。
+>
+> **Minimum participation requirement: 15 teams.** If fewer than 15 teams have registered when registration closes on January 12, 2027 (Beijing time), the tournament will be cancelled because the minimum participation requirement has not been met. All registered teams will receive a full refund of any entry fees paid. The organizer will refund the original payment method within seven business days of the cancellation announcement. No refund request is required.
+
 **赛事取消时，所有已缴费队伍均获全额退款，包括海选已淘汰的队伍。每队人民币 4,700 元，取消公告发布后 7 个工作日内原路退回。**
 
 **If the tournament is cancelled, every paying team receives a full CNY 4,700 refund, including teams eliminated in the qualifier. Refunds go to the original payment method within seven business days of the cancellation announcement.**
