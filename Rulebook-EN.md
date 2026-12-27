@@ -148,7 +148,7 @@ XyraLuneEsports is committed to delivering high-quality, fair, exciting and mutu
 
 | Milestone | Time (Beijing Time) |
 | --- | --- |
-| Announcement and additional information | Dates to be announced, no later than two weeks before qualification begins |
+| Tournament announcement and additional information | Published · [View announcement and additional information](Announcement-and-Additional-Information.md) |
 | Registration | Opens January 4, 2027, at least one week after the announcement. Registration closes and all teams pay on January 12. |
 | Roster lock and seeding | Rosters lock on January 13. Initial seeding for both the qualifier and the top eight uses the [December 7, 2026 Global VRS invitation list](https://github.com/ValveSoftware/counter-strike_regional_standings/blob/main/invitation/2026/standings_global_2026_12_07.md). |
 | Competition dates (Beijing time, UTC+8) | Open qualifier on January 14, 2027. Top eight on January 22–25, with the grand final on January 25. |
