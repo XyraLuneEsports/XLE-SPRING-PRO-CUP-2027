@@ -862,6 +862,32 @@ Officials may postpone or refuse a team's entry to a match until online integrit
 | 2027-01-24 | Lower bracket rounds 2 and 3 and upper bracket final (4 BO3s total) |
 | 2027-01-25 | Lower bracket final (BO3) and grand final (BO3) |
 
+### Match start times
+
+2027 · [Full schedule](https://docs.google.com/spreadsheets/d/1sNOZZMeFiERC87fCayEL5efLxIN4L6OR7QOnltwDKZQ/edit?gid=1168248274#gid=1168248274)
+
+Match IDs restart at M1 for the playoffs.
+
+| Date | Match | Beijing (UTC+8) | CET (UTC+1) | Round | Format |
+|---|---|---|---|---|---|
+| 01-14 | M1-M32 | 13:00 | 06:00 | 64 to 32 | BO1 |
+| 01-14 | M33-M48 | 14:00 | 07:00 | 32 to 16 | BO1 |
+| 01-14 | M49–M56 | 15:00 | 08:00 | 16 to 8 | BO1 |
+| 01-22 | M1 | 13:00 | 06:00 | Upper Bracket Round 1 | BO3 |
+| 01-22 | M2 | 16:00 | 09:00 | Upper Bracket Round 1 | BO3 |
+| 01-22 | M3 | 19:00 | 12:00 | Upper Bracket Round 1 | BO3 |
+| 01-22 | M4 | 21:00 | 14:00 | Upper Bracket Round 1 | BO3 |
+| 01-23 | M5 | 13:00 | 06:00 | Lower Bracket Round 1 | BO3 |
+| 01-23 | M6 | 16:00 | 09:00 | Lower Bracket Round 1 | BO3 |
+| 01-23 | M7 | 19:00 | 12:00 | Upper Bracket Semifinals | BO3 |
+| 01-23 | M8 | 21:00 | 14:00 | Upper Bracket Semifinals | BO3 |
+| 01-24 | M9 | 13:00 | 06:00 | Lower Bracket Round 2 | BO3 |
+| 01-24 | M10 | 16:00 | 09:00 | Lower Bracket Round 2 | BO3 |
+| 01-24 | M11 | 19:00 | 12:00 | Upper Bracket Final | BO3 |
+| 01-24 | M12 | 21:00 | 14:00 | Lower Bracket Round 3 | BO3 |
+| 01-25 | M13 | 13:00 | 06:00 | Lower Bracket Final | BO3 |
+| 01-25 | M14 | 20:00 | 13:00 | Grand Final | BO3 |
+
 | Within 30 working days after | Prize paid to team corporate account by placement (taxes borne by team) |
 
 <a id="xle-83"></a>

@@ -19,3 +19,5 @@ Within 48 hours after your team submits the registration form, XyraLuneEsports s
 ## [赛事公告与补充信息 / Announcement and Additional Information](Announcement-and-Additional-Information.md)
 
 [报名费退款规则与查询 / Entry fee refunds and inquiries](Refund-Policy.md)
+
+[完整赛程 / Full schedule](https://docs.google.com/spreadsheets/d/1sNOZZMeFiERC87fCayEL5efLxIN4L6OR7QOnltwDKZQ/edit?gid=1168248274#gid=1168248274)

@@ -34,3 +34,5 @@ Check registration timestamps, team names and confirmation status.
 [中文规则书](Rulebook-CN.md) · [English rulebook](Rulebook-EN.md)
 
 [报名费退款规则与查询 / Entry fee refunds and inquiries](Refund-Policy.md)
+
+[完整赛程 / Full schedule](https://docs.google.com/spreadsheets/d/1sNOZZMeFiERC87fCayEL5efLxIN4L6OR7QOnltwDKZQ/edit?gid=1168248274#gid=1168248274)
