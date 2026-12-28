@@ -12,8 +12,11 @@
 > Region: Asia
 > Format: All Stages Online
 > Broadcast delay: 240 seconds (4 minutes)
+
+> [!IMPORTANT]
+> **Governing language and interpretation**
 >
-> Should any discrepancy arise, the Chinese version officially published by XyraLuneEsports shall prevail. The Organizer reserves the right of final interpretation.
+> If language versions of this rulebook differ, or if the meaning or scope of any provision is ambiguous, the [Chinese rulebook](Rulebook-CN.md) officially published by XyraLuneEsports shall govern both interpretation and application. The Organizer retains final authority to interpret this rulebook.
 
 ---
 
