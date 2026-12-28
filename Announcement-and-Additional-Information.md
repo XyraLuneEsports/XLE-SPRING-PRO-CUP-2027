@@ -54,9 +54,9 @@ All dates are in 2027, Beijing time (UTC+8). See the rulebook and official sched
 
 | 日期 / Date | 场次 / Match | 北京 / Beijing (UTC+8) | CET (UTC+1) | 轮次 / Round | 赛制 / Format |
 |---|---|---|---|---|---|
-| 01-14 | M1-M32 | 13:00 | 06:00 | 64 进 32 / 64 to 32 | BO1 |
-| 01-14 | M33-M48 | 14:00 | 07:00 | 32 进 16 / 32 to 16 | BO1 |
-| 01-14 | M49–M56 | 15:00 | 08:00 | 16 进 8 / 16 to 8 | BO1 |
+| 01-14 | M1-M32 | 19:00 | 12:00 | 64 进 32 / 64 to 32 | BO1 |
+| 01-14 | M33-M48 | 20:00 | 13:00 | 32 进 16 / 32 to 16 | BO1 |
+| 01-14 | M49–M56 | 21:00 | 14:00 | 16 进 8 / 16 to 8 | BO1 |
 | 01-22 | M1 | 13:00 | 06:00 | 胜者组第一轮 / Upper Bracket Round 1 | BO3 |
 | 01-22 | M2 | 16:00 | 09:00 | 胜者组第一轮 / Upper Bracket Round 1 | BO3 |
 | 01-22 | M3 | 19:00 | 12:00 | 胜者组第一轮 / Upper Bracket Round 1 | BO3 |
